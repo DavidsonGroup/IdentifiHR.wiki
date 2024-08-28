@@ -6,5 +6,7 @@ Processed counts can then be used by the predictHr() function to infer HR status
 
 The output of IdentifiHR is a data frame containing both a discrete prediction of HR status, being HR deficient ("HRD") OR HR proficient ("HRP"), in addition to the probability that a sample is HRD.
 
-# Package overview
-<img src="https://github.com/user-attachments/assets/39074ab5-9de9-45e2-9104-4c65a2a2b4a5">
+# Package overview:
+
+![identifiHRPackageOverview](https://github.com/user-attachments/assets/6e551c92-34fb-4c7c-b40f-4f3b61e333b6)
+
