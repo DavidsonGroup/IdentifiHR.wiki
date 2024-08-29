@@ -3,8 +3,7 @@ IdentifiHR can predict HR status in a single HGSC sample or across many samples.
 
 ### Load example data: 
 
-To see what your input matrix or data frame should look like, and to test  package functions, we have included an example dataset, containing 10 HGSC samples.
-To load this example data frame of raw gene expression counts, please use the following R code:
+To load an example data frame of raw gene expression counts, please use the following R code:
 
 ```
 data(rawCounts)
@@ -19,6 +18,16 @@ processedCounts <- processCounts(y = rawCounts, geneIds = "ENSEMBL")
 predictions <- predictHr(processedCounts)
 ```
 # Detailed user guide:
+
+### Load example data: 
+
+To see what your input matrix or data frame should look like, and to test  package functions, we have included an example dataset, containing 10 HGSC samples.
+To load this example data frame of raw gene expression counts, please use the following R code:
+
+```
+data(rawCounts)
+```
+
 ### Processing raw gene expression counts
 Raw gene expression counts must be processed using the "processCounts()" function. 
 
