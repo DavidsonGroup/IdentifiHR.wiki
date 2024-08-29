@@ -10,6 +10,8 @@ To load this example data frame of raw gene expression counts, please use the fo
 data(rawCounts)
 ```
 
+### Process counts and predict HR status:
+
 For basic IdentifiHR HR status prediction, please use the following code in R:
 
 ```
