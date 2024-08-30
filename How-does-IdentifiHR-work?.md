@@ -8,5 +8,6 @@ The output of IdentifiHR is a data frame containing both a discrete prediction o
 
 # Package overview:
 
-![identifiHRPackageOverview](https://github.com/user-attachments/assets/6e551c92-34fb-4c7c-b40f-4f3b61e333b6)
+![identifiHRPackageOverview](https://github.com/user-attachments/assets/d758f58c-9c37-4fc1-b8c5-5089505d5931)
+
 
